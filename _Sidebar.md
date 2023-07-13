@@ -15,11 +15,7 @@
 </details>
 
 <details>
-  <summary>
-
-  ### Code Structure
-
-  </summary>
+  <summary>Code Structure</summary>
   
   - [[The Main Directory]]
   - [[Directories: config]]
