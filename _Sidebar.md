@@ -2,7 +2,6 @@
   <summary>
 
   ### Web Development
-
   </summary>
   
   - [[Website Anatomy]]
