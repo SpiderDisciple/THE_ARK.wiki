@@ -7,11 +7,7 @@
 </details>
 
 <details>
-  <summary>
-
-  ### JavaScript
-
-  </summary>
+  <summary>JavaScript</summary>
   
   - [[Async‐Await]]
   - [[Modules]]
