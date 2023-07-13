@@ -7,7 +7,7 @@
 <details>
   <summary>JavaScript</summary>
   
-  - [[Async\-Await]]
+  - [[Async-Await]]
   - [[Modules]]
   - [[Testing in JS: Jest]]
 </details>
