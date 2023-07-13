@@ -1,13 +1,19 @@
 ### [[Home]]
 
 <details>
-  <summary>Web Development</summary>
+  <summary>
+
+  ### Web Development
+  </summary>
   
   - [[Website Anatomy]]
 </details>
 
 <details>
-  <summary>JavaScript</summary>
+  <summary>
+
+  ### JavaScript
+  </summary>
   
   - [[Async‐Await]]
   - [[Modules]]
@@ -15,7 +21,10 @@
 </details>
 
 <details>
-  <summary>Code Structure</summary>
+  <summary>
+
+  ### Code Structure
+  </summary>
   
   - [[The Main Directory]]
   - [[Directories: config]]
