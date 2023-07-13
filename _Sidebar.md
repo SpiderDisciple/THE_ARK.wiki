@@ -1,7 +1,7 @@
 <details>
   <summary>
 
-  Web Development
+  ##### Web Development
 
   </summary>
   
@@ -11,7 +11,7 @@
 <details>
   <summary>
 
-  Javascript
+  ##### Javascript
 
   </summary>
   
@@ -23,7 +23,7 @@
 <details>
   <summary>
 
-  Code Structure
+  ##### Code Structure
 
   </summary>
   
