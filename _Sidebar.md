@@ -1,46 +1,21 @@
 <details>
-  <summary>Click me</summary>
+  <summary>Web Development</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-  ### Some Code
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
+  - [[Website Anatomy]]
 </details>
 
-**Web Development**
-- [[Website Anatomy]]
-
-**Javascript**
-- [[Async-Await]]
-- [[Modules]]
-- [[Testing in JS: Jest]]
-
-**Code Structure**
-- [[The Main Directory]]
-- [[Directories: config]]
-- [[Directories: routes]]
+<details>
+  <summary>JavaScript</summary>
+  
+  - [[Async-Await]]
+  - [[Modules]]
+  - [[Testing in JS: Jest]]
+</details>
 
 <details>
-  <summary>Click me</summary>
+  <summary>Code Structure</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-  ### Some Code
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
+  - [[The Main Directory]]
+  - [[Directories: config]]
+  - [[Directories: routes]]
 </details>
