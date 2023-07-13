@@ -1,11 +1,7 @@
 ### [[Home]]
 
 <details>
-  <summary>
-
-  ### Web Development
-
-  </summary>
+  <summary>Web Development</summary>
   
   - [[Website Anatomy]]
 </details>
