@@ -1,8 +1,6 @@
-_Transcribed from the storyboard project._
-
 With Node.js, we can have our project files work together as **modules.** A module is a set of code (functions, data, etc.) that you define in one file, and then can export and use in other files. This is almost like classes in other languages.
 
-For our project, we're going to be creating a bunch of different JS files in different directories, and each of these will be a module that is in charge of doing different things. By exporting and importing, we can then use these modules in other files as we need.
+In a webdev project, we're going to be creating a bunch of different JS files in different directories, and each of these will be a module that is in charge of doing different things. By exporting and importing, we can then use these modules in other files as we need.
 
 For example, in our app, our highest-level file will most likely be `app.js`. In other words, in order to run our site, the first file Node will look at is `app.js`: it should find a `main` method there to execute in order to start the program. The `main` method will have various functions like starting our web server, setting up our API routes, connecting to our database, etc. But, in order to do these things, the `main` method will utilize the functions that we define in *other modules.* For instance, our `config` directory has a file named `mongoConnection.js` which contains a method that connects our program to a database. Instead of reprogramming the connection method inside of `main`, we can *import* the connection method from the `mongoConnection.js` file and then simply call it within `main`.
 
